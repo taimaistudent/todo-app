@@ -8,7 +8,7 @@
       :root {
         color-scheme: light;
         font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        background: #f7f4ee;
+        background: #eef6f8;
         color: #18212f;
       }
 
@@ -22,7 +22,7 @@
       main {
         width: min(720px, calc(100vw - 32px));
         padding: 36px;
-        border: 1px solid #d8d2c7;
+        border: 1px solid #c9dce1;
         border-radius: 8px;
         background: #ffffff;
         box-shadow: 0 20px 60px rgb(24 33 47 / 10%);
@@ -32,6 +32,7 @@
         margin: 0 0 12px;
         font-size: clamp(2rem, 6vw, 4rem);
         letter-spacing: 0;
+        color: #173b57;
       }
 
       p {
@@ -52,25 +53,24 @@
       li {
         padding: 14px 16px;
         border-radius: 8px;
-        background: #eef7f0;
-        border: 1px solid #cfe5d5;
+        background: #edf5ff;
+        border: 1px solid #c9def5;
       }
 
       strong {
-        color: #0c6b3d;
+        color: #0f5b99;
       }
     </style>
   </head>
   <body>
     <main>
-      <h1>Todo App v1</h1>
-      <p>This page is deployed by Argo CD from GitHub into K3s.</p>
+      <h1>Todo App v2</h1>
+      <p>This update was committed to GitHub, then reconciled into K3s by Argo CD.</p>
       <ul>
-        <li><strong>Done:</strong> first Git push</li>
-        <li><strong>Watching:</strong> Argo CD sync from the repository</li>
-        <li><strong>Next:</strong> change this page and push v2</li>
+        <li><strong>Done:</strong> second Git push</li>
+        <li><strong>Rolled out:</strong> a new generated ConfigMap</li>
+        <li><strong>Visible at:</strong> http://192.168.2.103:30091</li>
       </ul>
     </main>
   </body>
 </html>
-
